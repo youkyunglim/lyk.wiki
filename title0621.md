@@ -1,2 +1,2 @@
-[link text1](https://github.com/youkyunglim/lyk.wiki#test)
+[link text1](https://github.com/youkyunglim/lyk.wiki#link text1)
 testtest
